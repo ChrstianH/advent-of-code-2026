@@ -1,0 +1,12 @@
+<p>
+  Counts:
+  <% @counts.each do |a| %>
+    <p><%= a[0] %>: <%= a[1] %></p>
+  <% end %>
+
+  Result:
+
+  <p><%= @result %></p>
+</p>
+
+<a href="<%= root_path %>">Back</a>
